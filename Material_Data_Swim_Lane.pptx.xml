@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<presentation xmlns="http://schemas.openxmlformats.org/presentationml/2006/main">
+  <slide>
+    <title>Material Data Management - Swim Lane Diagram</title>
+    <content>
+      <!-- This is a template structure for PowerPoint import -->
+      <!-- Use PowerPoint's Insert > Object > Create from File to import the SVG -->
+      
+      <swimlane name="Process Owner" color="#90EE90">
+        <shape type="rectangle" text="Gather Material Data" x="50" y="150" width="120" height="60" fill="#87CEEB"/>
+        <shape type="oval" text="Keep" x="320" y="180" width="100" height="50" fill="#708090"/>
+        <shape type="oval" text="Redeployment Possible" x="480" y="180" width="120" height="50" fill="#708090"/>
+        <shape type="oval" text="Review Usage" x="640" y="180" width="100" height="50" fill="#708090"/>
+        <shape type="oval" text="Research Vendor" x="960" y="180" width="110" height="50" fill="#708090"/>
+        <shape type="oval" text="Liquidation" x="1080" y="220" width="100" height="50" fill="#708090"/>
+        <shape type="oval" text="Scrap" x="1080" y="280" width="80" height="50" fill="#708090"/>
+      </swimlane>
+      
+      <swimlane name="Decision Maker" color="#ADD8E6">
+        <shape type="diamond" text="Critical and/or on BOM?" x="220" y="470" width="80" height="80" fill="#87CEEB"/>
+        <shape type="diamond" text="Obsolete?" x="380" y="470" width="80" height="80" fill="#87CEEB"/>
+        <shape type="diamond" text="Last Sale >=12M?" x="540" y="470" width="80" height="80" fill="#87CEEB"/>
+        <shape type="diamond" text="Approved?" x="700" y="470" width="80" height="80" fill="#87CEEB"/>
+        <shape type="diamond" text="Last Receipt &lt;Year AND Value >=25k?" x="860" y="470" width="80" height="80" fill="#87CEEB"/>
+        <shape type="diamond" text="Value >=1500?" x="1020" y="470" width="80" height="80" fill="#87CEEB"/>
+      </swimlane>
+      
+      <connections>
+        <arrow from="Gather Material Data" to="Critical and/or on BOM?" label=""/>
+        <arrow from="Critical and/or on BOM?" to="Keep" label="YES" color="green"/>
+        <arrow from="Critical and/or on BOM?" to="Obsolete?" label="NO" color="red"/>
+        <arrow from="Obsolete?" to="Redeployment Possible" label="YES" color="green"/>
+        <arrow from="Obsolete?" to="Last Sale >=12M?" label="NO" color="red"/>
+        <arrow from="Last Sale >=12M?" to="Review Usage" label="YES" color="green"/>
+        <arrow from="Last Sale >=12M?" to="Approved?" label="NO" color="red"/>
+        <arrow from="Approved?" to="Keep" label="YES" color="green"/>
+        <arrow from="Approved?" to="Last Receipt &lt;Year AND Value >=25k?" label="NO" color="red"/>
+        <arrow from="Last Receipt &lt;Year AND Value >=25k?" to="Research Vendor" label="YES" color="green"/>
+        <arrow from="Last Receipt &lt;Year AND Value >=25k?" to="Value >=1500?" label="NO" color="red"/>
+        <arrow from="Value >=1500?" to="Liquidation" label="YES" color="green"/>
+        <arrow from="Value >=1500?" to="Scrap" label="NO" color="red"/>
+      </connections>
+    </content>
+  </slide>
+</presentation>

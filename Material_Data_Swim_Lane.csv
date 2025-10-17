@@ -1,0 +1,17 @@
+Swim Lane,Step,Type,Description,Yes Path,No Path,Notes
+Process Owner,1,Start,Gather Material Data,2,,Initial data collection
+Decision Maker,2,Decision,Critical and/or on a BOM?,3,4,Key decision point for criticality
+Process Owner,3,Action,Keep,,END,Retain material in inventory
+Decision Maker,4,Decision,Obsolete?,5,6,Check if material is obsolete
+Process Owner,5,Action,Redeployment Possible,,END,Find alternative use
+Decision Maker,6,Decision,Last Sale >=12M?,7,8,Check sales history
+Process Owner,7,Action,Review Usage,,END,Analyze usage patterns
+Decision Maker,8,Decision,Last Sale <6M?,9,10,Recent sales check
+Process Owner,9,Action,Keep,,END,Retain based on recent activity
+Decision Maker,10,Decision,Approved?,11,12,Authorization check
+Process Owner,11,Action,Keep,,END,Authorized retention
+Decision Maker,12,Decision,Last Receipt <Year AND Value >=25k?,13,14,High value recent receipt check
+Process Owner,13,Action,Research Vendor,,END,Investigate supplier options
+Decision Maker,14,Decision,Value >=1500?,15,16,Value threshold check
+Process Owner,15,Action,Liquidation,,END,Sell or dispose of material
+Process Owner,16,Action,Scrap,,END,Dispose of low-value material
