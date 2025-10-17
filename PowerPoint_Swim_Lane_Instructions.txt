@@ -1,0 +1,87 @@
+MATERIAL DATA MANAGEMENT SWIM LANE DIAGRAM - POWERPOINT CREATION GUIDE
+
+=== SLIDE LAYOUT ===
+Use a blank slide and create two horizontal swim lanes:
+
+SWIM LANE 1: PROCESS OWNER (Top half of slide)
+- Background color: Light Green (#90EE90)
+- Contains: Process boxes and Action ovals
+
+SWIM LANE 2: DECISION MAKER (Bottom half of slide)
+- Background color: Light Blue (#ADD8E6)
+- Contains: Decision diamonds
+
+=== SHAPES TO CREATE ===
+
+PROCESS OWNER LANE:
+1. Rectangle (Start): "Gather Material Data"
+   - Fill: Light Blue (#87CEEB)
+   - Border: Dark Blue (#4682B4), 2pt
+   - Position: Left side
+
+2. Oval (Actions): Create 6 ovals with these labels:
+   - "Keep"
+   - "Redeployment Possible"  
+   - "Review Usage"
+   - "Research Vendor"
+   - "Liquidation"
+   - "Scrap"
+   - Fill: Gray (#708090)
+   - Text: White
+   - Border: Dark Gray (#2F4F4F), 2pt
+
+DECISION MAKER LANE:
+Create 6 diamonds with these labels:
+1. "Critical and/or on BOM?"
+2. "Obsolete?"
+3. "Last Sale >=12M?"
+4. "Approved?"
+5. "Last Receipt <Year AND Value >=25k?"
+6. "Value >=1500?"
+
+Diamond formatting:
+- Fill: Light Blue (#87CEEB)
+- Border: Dark Blue (#4682B4), 2pt
+- Text: Black, Bold
+
+=== FLOW CONNECTIONS ===
+
+Connect shapes with arrows showing the decision flow:
+
+START → Critical/BOM Decision
+├─ YES → Keep (Action)
+└─ NO → Obsolete Decision
+    ├─ YES → Redeployment Possible (Action)
+    └─ NO → Last Sale >=12M Decision
+        ├─ YES → Review Usage (Action)
+        └─ NO → Last Sale <6M (implied decision)
+            ├─ YES → Keep (Action)
+            └─ NO → Approved Decision
+                ├─ YES → Keep (Action)
+                └─ NO → Last Receipt/Value Decision
+                    ├─ YES → Research Vendor (Action)
+                    └─ NO → Value >=1500 Decision
+                        ├─ YES → Liquidation (Action)
+                        └─ NO → Scrap (Action)
+
+=== ARROW LABELS ===
+Add text boxes near arrows:
+- Green "YES" for positive paths
+- Red "NO" for negative paths
+
+=== COLORS REFERENCE ===
+- Process Owner Lane Background: #90EE90 (Light Green)
+- Decision Maker Lane Background: #ADD8E6 (Light Blue)
+- Process/Decision Shapes: #87CEEB (Sky Blue)
+- Action Shapes: #708090 (Slate Gray)
+- Borders: #4682B4 (Steel Blue) or #2F4F4F (Dark Slate Gray)
+- YES text: Green (#008000)
+- NO text: Red (#FF0000)
+
+=== POWERPOINT TIPS ===
+1. Use Insert > Shapes to create rectangles, ovals, and diamonds
+2. Use Insert > Text Box for labels
+3. Use Insert > Shapes > Lines > Arrow for connectors
+4. Group related elements together for easy editing
+5. Use Align tools to keep shapes organized
+6. Save as .pptx for full editability

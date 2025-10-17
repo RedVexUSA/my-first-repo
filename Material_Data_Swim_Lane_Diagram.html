@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Material Data Management Swim Lane Diagram</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .swimlane-container { border: 2px solid #333; margin: 20px 0; }
+        .swimlane-header { background-color: #4CAF50; color: white; padding: 10px; font-weight: bold; text-align: center; }
+        .swimlane-content { padding: 20px; min-height: 400px; position: relative; }
+        .process-box { 
+            background-color: #87CEEB; 
+            border: 2px solid #4682B4; 
+            padding: 10px; 
+            margin: 10px; 
+            border-radius: 5px; 
+            display: inline-block; 
+            width: 120px; 
+            text-align: center; 
+        }
+        .decision-diamond { 
+            background-color: #87CEEB; 
+            border: 2px solid #4682B4; 
+            padding: 10px; 
+            margin: 10px; 
+            transform: rotate(45deg); 
+            display: inline-block; 
+            width: 80px; 
+            height: 80px; 
+            text-align: center; 
+            line-height: 60px; 
+        }
+        .decision-text { transform: rotate(-45deg); font-size: 10px; }
+        .action-oval { 
+            background-color: #708090; 
+            color: white; 
+            border: 2px solid #2F4F4F; 
+            padding: 10px; 
+            margin: 10px; 
+            border-radius: 50px; 
+            display: inline-block; 
+            width: 100px; 
+            text-align: center; 
+        }
+        .flow-arrow { color: #333; font-weight: bold; margin: 0 10px; }
+        .yes-path { color: green; font-weight: bold; }
+        .no-path { color: red; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Material Data Management Process - Swim Lane Diagram</h1>
+    
+    <div class="swimlane-container">
+        <div class="swimlane-header">Process Owner</div>
+        <div class="swimlane-content">
+            <div class="process-box">Gather Material Data</div>
+            <span class="flow-arrow">→</span>
+            <div class="action-oval">Keep</div>
+            <div class="action-oval">Redeployment Possible</div>
+            <div class="action-oval">Review Usage</div>
+            <div class="action-oval">Research Vendor</div>
+            <div class="action-oval">Liquidation</div>
+            <div class="action-oval">Scrap</div>
+        </div>
+    </div>
+    
+    <div class="swimlane-container">
+        <div class="swimlane-header">Decision Maker</div>
+        <div class="swimlane-content">
+            <div class="decision-diamond">
+                <div class="decision-text">Critical and/or on BOM?</div>
+            </div>
+            <div class="decision-diamond">
+                <div class="decision-text">Obsolete?</div>
+            </div>
+            <div class="decision-diamond">
+                <div class="decision-text">Last Sale >=12M?</div>
+            </div>
+            <div class="decision-diamond">
+                <div class="decision-text">Approved?</div>
+            </div>
+            <div class="decision-diamond">
+                <div class="decision-text">Last Receipt <Year AND Value >=25k?</div>
+            </div>
+            <div class="decision-diamond">
+                <div class="decision-text">Value >=1500?</div>
+            </div>
+        </div>
+    </div>
+    
+    <h2>Decision Flow Logic</h2>
+    <table border="1" style="border-collapse: collapse; width: 100%;">
+        <tr style="background-color: #f2f2f2;">
+            <th>Decision Point</th>
+            <th>Yes Path</th>
+            <th>No Path</th>
+        </tr>
+        <tr>
+            <td>Critical and/or on BOM?</td>
+            <td class="yes-path">Keep</td>
+            <td class="no-path">Check if Obsolete</td>
+        </tr>
+        <tr>
+            <td>Obsolete?</td>
+            <td class="yes-path">Redeployment Possible</td>
+            <td class="no-path">Check Last Sale >=12M</td>
+        </tr>
+        <tr>
+            <td>Last Sale >=12M?</td>
+            <td class="yes-path">Review Usage</td>
+            <td class="no-path">Check Last Sale <6M</td>
+        </tr>
+        <tr>
+            <td>Last Sale <6M?</td>
+            <td class="yes-path">Keep</td>
+            <td class="no-path">Check if Approved</td>
+        </tr>
+        <tr>
+            <td>Approved?</td>
+            <td class="yes-path">Keep</td>
+            <td class="no-path">Check Last Receipt & Value</td>
+        </tr>
+        <tr>
+            <td>Last Receipt <Year AND Value >=25k?</td>
+            <td class="yes-path">Research Vendor</td>
+            <td class="no-path">Check Value >=1500</td>
+        </tr>
+        <tr>
+            <td>Value >=1500?</td>
+            <td class="yes-path">Liquidation</td>
+            <td class="no-path">Scrap</td>
+        </tr>
+    </table>
+</body>
+</html>

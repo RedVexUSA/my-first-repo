@@ -1,0 +1,149 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Title>Material Data Management Swim Lane Diagram</Title>
+  <Author>Process Flow Generator</Author>
+  <Created>2025-10-17</Created>
+ </DocumentProperties>
+ <Styles>
+  <Style ss:ID="Header">
+   <Interior ss:Color="#4CAF50" ss:Pattern="Solid"/>
+   <Font ss:Bold="1" ss:Color="#FFFFFF"/>
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center"/>
+  </Style>
+  <Style ss:ID="Process">
+   <Interior ss:Color="#87CEEB" ss:Pattern="Solid"/>
+   <Borders>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"/>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"/>
+   </Borders>
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center"/>
+  </Style>
+  <Style ss:ID="Decision">
+   <Interior ss:Color="#87CEEB" ss:Pattern="Solid"/>
+   <Borders>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"/>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"/>
+   </Borders>
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center"/>
+  </Style>
+  <Style ss:ID="Action">
+   <Interior ss:Color="#708090" ss:Pattern="Solid"/>
+   <Font ss:Color="#FFFFFF"/>
+   <Borders>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="2"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="2"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="2"/>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="2"/>
+   </Borders>
+   <Alignment ss:Horizontal="Center" ss:Vertical="Center"/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="Swim Lane Diagram">
+  <Table>
+   <Column ss:Width="150"/>
+   <Column ss:Width="120"/>
+   <Column ss:Width="120"/>
+   <Column ss:Width="120"/>
+   <Column ss:Width="120"/>
+   <Column ss:Width="120"/>
+   <Column ss:Width="120"/>
+   <Column ss:Width="120"/>
+   <Row ss:Height="30">
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Swim Lane</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Step 1</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Step 2</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Step 3</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Step 4</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Step 5</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Step 6</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Step 7</Data></Cell>
+   </Row>
+   <Row ss:Height="40">
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Process Owner</Data></Cell>
+    <Cell ss:StyleID="Process"><Data ss:Type="String">Gather Material Data</Data></Cell>
+    <Cell ss:StyleID="Action"><Data ss:Type="String">Keep</Data></Cell>
+    <Cell ss:StyleID="Action"><Data ss:Type="String">Redeployment Possible</Data></Cell>
+    <Cell ss:StyleID="Action"><Data ss:Type="String">Review Usage</Data></Cell>
+    <Cell ss:StyleID="Action"><Data ss:Type="String">Research Vendor</Data></Cell>
+    <Cell ss:StyleID="Action"><Data ss:Type="String">Liquidation</Data></Cell>
+    <Cell ss:StyleID="Action"><Data ss:Type="String">Scrap</Data></Cell>
+   </Row>
+   <Row ss:Height="40">
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Decision Maker</Data></Cell>
+    <Cell ss:StyleID="Decision"><Data ss:Type="String">Critical and/or on BOM?</Data></Cell>
+    <Cell ss:StyleID="Decision"><Data ss:Type="String">Obsolete?</Data></Cell>
+    <Cell ss:StyleID="Decision"><Data ss:Type="String">Last Sale >=12M?</Data></Cell>
+    <Cell ss:StyleID="Decision"><Data ss:Type="String">Approved?</Data></Cell>
+    <Cell ss:StyleID="Decision"><Data ss:Type="String">Last Receipt &lt;Year AND Value >=25k?</Data></Cell>
+    <Cell ss:StyleID="Decision"><Data ss:Type="String">Value >=1500?</Data></Cell>
+    <Cell></Cell>
+   </Row>
+  </Table>
+ </Worksheet>
+ <Worksheet ss:Name="Decision Logic">
+  <Table>
+   <Column ss:Width="200"/>
+   <Column ss:Width="150"/>
+   <Column ss:Width="150"/>
+   <Column ss:Width="200"/>
+   <Row ss:Height="25">
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Decision Point</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Yes Path</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">No Path</Data></Cell>
+    <Cell ss:StyleID="Header"><Data ss:Type="String">Notes</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">Critical and/or on BOM?</Data></Cell>
+    <Cell><Data ss:Type="String">Keep</Data></Cell>
+    <Cell><Data ss:Type="String">Check if Obsolete</Data></Cell>
+    <Cell><Data ss:Type="String">Key decision for critical materials</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">Obsolete?</Data></Cell>
+    <Cell><Data ss:Type="String">Redeployment Possible</Data></Cell>
+    <Cell><Data ss:Type="String">Check Last Sale >=12M</Data></Cell>
+    <Cell><Data ss:Type="String">Determine if material is obsolete</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">Last Sale >=12M?</Data></Cell>
+    <Cell><Data ss:Type="String">Review Usage</Data></Cell>
+    <Cell><Data ss:Type="String">Check Last Sale &lt;6M</Data></Cell>
+    <Cell><Data ss:Type="String">Check sales history over 12 months</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">Last Sale &lt;6M?</Data></Cell>
+    <Cell><Data ss:Type="String">Keep</Data></Cell>
+    <Cell><Data ss:Type="String">Check if Approved</Data></Cell>
+    <Cell><Data ss:Type="String">Recent sales activity check</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">Approved?</Data></Cell>
+    <Cell><Data ss:Type="String">Keep</Data></Cell>
+    <Cell><Data ss:Type="String">Check Last Receipt &amp; Value</Data></Cell>
+    <Cell><Data ss:Type="String">Authorization required</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">Last Receipt &lt;Year AND Value >=25k?</Data></Cell>
+    <Cell><Data ss:Type="String">Research Vendor</Data></Cell>
+    <Cell><Data ss:Type="String">Check Value >=1500</Data></Cell>
+    <Cell><Data ss:Type="String">High value recent receipt</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">Value >=1500?</Data></Cell>
+    <Cell><Data ss:Type="String">Liquidation</Data></Cell>
+    <Cell><Data ss:Type="String">Scrap</Data></Cell>
+    <Cell><Data ss:Type="String">Value threshold for disposal method</Data></Cell>
+   </Row>
+  </Table>
+ </Worksheet>
+</Workbook>

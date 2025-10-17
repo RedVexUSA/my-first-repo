@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="800" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="800" fill="#f8f9fa"/>
+  
+  <!-- Swim Lane Headers -->
+  <rect x="0" y="0" width="1200" height="60" fill="#4CAF50"/>
+  <text x="600" y="35" text-anchor="middle" fill="white" font-family="Arial" font-size="18" font-weight="bold">Material Data Management Process</text>
+  
+  <!-- Process Owner Lane -->
+  <rect x="0" y="60" width="1200" height="300" fill="#90EE90" stroke="#333" stroke-width="2"/>
+  <text x="20" y="85" fill="#333" font-family="Arial" font-size="14" font-weight="bold">PROCESS OWNER</text>
+  
+  <!-- Decision Maker Lane -->
+  <rect x="0" y="360" width="1200" height="300" fill="#ADD8E6" stroke="#333" stroke-width="2"/>
+  <text x="20" y="385" fill="#333" font-family="Arial" font-size="14" font-weight="bold">DECISION MAKER</text>
+  
+  <!-- Start Process -->
+  <rect x="50" y="150" width="120" height="60" rx="5" fill="#87CEEB" stroke="#4682B4" stroke-width="2"/>
+  <text x="110" y="175" text-anchor="middle" fill="#000" font-family="Arial" font-size="10" font-weight="bold">Gather</text>
+  <text x="110" y="190" text-anchor="middle" fill="#000" font-family="Arial" font-size="10" font-weight="bold">Material Data</text>
+  
+  <!-- Decision 1: Critical/BOM -->
+  <g transform="translate(220,470) rotate(45)">
+    <rect x="-40" y="-40" width="80" height="80" fill="#87CEEB" stroke="#4682B4" stroke-width="2"/>
+  </g>
+  <text x="220" y="465" text-anchor="middle" fill="#000" font-family="Arial" font-size="8" font-weight="bold">Critical</text>
+  <text x="220" y="475" text-anchor="middle" fill="#000" font-family="Arial" font-size="8" font-weight="bold">and/or</text>
+  <text x="220" y="485" text-anchor="middle" fill="#000" font-family="Arial" font-size="8" font-weight="bold">on BOM?</text>
+  
+  <!-- Action: Keep (from Critical YES) -->
+  <ellipse cx="320" cy="180" rx="50" ry="25" fill="#708090" stroke="#2F4F4F" stroke-width="2"/>
+  <text x="320" y="185" text-anchor="middle" fill="white" font-family="Arial" font-size="10" font-weight="bold">Keep</text>
+  
+  <!-- Decision 2: Obsolete -->
+  <g transform="translate(380,470) rotate(45)">
+    <rect x="-40" y="-40" width="80" height="80" fill="#87CEEB" stroke="#4682B4" stroke-width="2"/>
+  </g>
+  <text x="380" y="475" text-anchor="middle" fill="#000" font-family="Arial" font-size="8" font-weight="bold">Obsolete?</text>
+  
+  <!-- Action: Redeployment Possible -->
+  <ellipse cx="480" cy="180" rx="60" ry="25" fill="#708090" stroke="#2F4F4F" stroke-width="2"/>
+  <text x="480" y="175" text-anchor="middle" fill="white" font-family="Arial" font-size="9" font-weight="bold">Redeployment</text>
+  <text x="480" y="185" text-anchor="middle" fill="white" font-family="Arial" font-size="9" font-weight="bold">Possible</text>
+  
+  <!-- Decision 3: Last Sale >=12M -->
+  <g transform="translate(540,470) rotate(45)">
+    <rect x="-40" y="-40" width="80" height="80" fill="#87CEEB" stroke="#4682B4" stroke-width="2"/>
+  </g>
+  <text x="540" y="465" text-anchor="middle" fill="#000" font-family="Arial" font-size="8" font-weight="bold">Last Sale</text>
+  <text x="540" y="475" text-anchor="middle" fill="#000" font-family="Arial" font-size="8" font-weight="bold">>=12M?</text>
+  
+  <!-- Action: Review Usage -->
+  <ellipse cx="640" cy="180" rx="50" ry="25" fill="#708090" stroke="#2F4F4F" stroke-width="2"/>
+  <text x="640" y="175" text-anchor="middle" fill="white" font-family="Arial" font-size="9" font-weight="bold">Review</text>
+  <text x="640" y="185" text-anchor="middle" fill="white" font-family="Arial" font-size="9" font-weight="bold">Usage</text>
+  
+  <!-- Decision 4: Approved -->
+  <g transform="translate(700,470) rotate(45)">
+    <rect x="-40" y="-40" width="80" height="80" fill="#87CEEB" stroke="#4682B4" stroke-width="2"/>
+  </g>
+  <text x="700" y="475" text-anchor="middle" fill="#000" font-family="Arial" font-size="8" font-weight="bold">Approved?</text>
+  
+  <!-- Decision 5: Last Receipt & Value -->
+  <g transform="translate(860,470) rotate(45)">
+    <rect x="-40" y="-40" width="80" height="80" fill="#87CEEB" stroke="#4682B4" stroke-width="2"/>
+  </g>
+  <text x="860" y="465" text-anchor="middle" fill="#000" font-family="Arial" font-size="7" font-weight="bold">Last Receipt</text>
+  <text x="860" y="475" text-anchor="middle" fill="#000" font-family="Arial" font-size="7" font-weight="bold">&lt;Year AND</text>
+  <text x="860" y="485" text-anchor="middle" fill="#000" font-family="Arial" font-size="7" font-weight="bold">Value >=25k?</text>
+  
+  <!-- Action: Research Vendor -->
+  <ellipse cx="960" cy="180" rx="55" ry="25" fill="#708090" stroke="#2F4F4F" stroke-width="2"/>
+  <text x="960" y="175" text-anchor="middle" fill="white" font-family="Arial" font-size="9" font-weight="bold">Research</text>
+  <text x="960" y="185" text-anchor="middle" fill="white" font-family="Arial" font-size="9" font-weight="bold">Vendor</text>
+  
+  <!-- Decision 6: Value >=1500 -->
+  <g transform="translate(1020,470) rotate(45)">
+    <rect x="-40" y="-40" width="80" height="80" fill="#87CEEB" stroke="#4682B4" stroke-width="2"/>
+  </g>
+  <text x="1020" y="465" text-anchor="middle" fill="#000" font-family="Arial" font-size="8" font-weight="bold">Value</text>
+  <text x="1020" y="475" text-anchor="middle" fill="#000" font-family="Arial" font-size="8" font-weight="bold">>=1500?</text>
+  
+  <!-- Action: Liquidation -->
+  <ellipse cx="1080" cy="220" rx="50" ry="25" fill="#708090" stroke="#2F4F4F" stroke-width="2"/>
+  <text x="1080" y="225" text-anchor="middle" fill="white" font-family="Arial" font-size="9" font-weight="bold">Liquidation</text>
+  
+  <!-- Action: Scrap -->
+  <ellipse cx="1080" cy="280" rx="40" ry="25" fill="#708090" stroke="#2F4F4F" stroke-width="2"/>
+  <text x="1080" y="285" text-anchor="middle" fill="white" font-family="Arial" font-size="9" font-weight="bold">Scrap</text>
+  
+  <!-- Flow Arrows and Labels -->
+  <!-- Start to Decision 1 -->
+  <line x1="170" y1="180" x2="200" y2="180" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <line x1="200" y1="180" x2="200" y2="450" stroke="#333" stroke-width="2"/>
+  <line x1="200" y1="450" x2="220" y2="450" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+  
+  <!-- Decision 1 YES to Keep -->
+  <line x1="240" y1="450" x2="260" y2="450" stroke="#333" stroke-width="2"/>
+  <line x1="260" y1="450" x2="260" y2="180" stroke="#333" stroke-width="2"/>
+  <line x1="260" y1="180" x2="270" y2="180" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <text x="250" y="315" fill="green" font-family="Arial" font-size="10" font-weight="bold">YES</text>
+  
+  <!-- Decision 1 NO to Decision 2 -->
+  <line x1="240" y1="470" x2="360" y2="470" stroke="#333" stroke-width="2" marker-end="url(#arrowhead)"/>
+  <text x="300" y="485" fill="red" font-family="Arial" font-size="10" font-weight="bold">NO</text>
+  
+  <!-- Arrow marker definition -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#333"/>
+    </marker>
+  </defs>
+  
+  <!-- Legend -->
+  <rect x="50" y="700" width="300" height="80" fill="white" stroke="#333" stroke-width="1"/>
+  <text x="60" y="720" fill="#333" font-family="Arial" font-size="12" font-weight="bold">Legend:</text>
+  <rect x="60" y="730" width="30" height="15" fill="#87CEEB" stroke="#4682B4" stroke-width="1"/>
+  <text x="100" y="742" fill="#333" font-family="Arial" font-size="10">Decision Point</text>
+  <ellipse cx="75" cy="760" rx="15" ry="8" fill="#708090" stroke="#2F4F4F" stroke-width="1"/>
+  <text x="100" y="765" fill="#333" font-family="Arial" font-size="10">Action/Process</text>
+</svg>
